@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Projeto perguntas no C#/1.0.0": {
+        "runtime": {
+          "Projeto perguntas no C#.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Projeto perguntas no C#/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

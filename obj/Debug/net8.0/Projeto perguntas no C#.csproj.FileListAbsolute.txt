@@ -1,0 +1,14 @@
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\bin\Debug\net8.0\Projeto perguntas no C#.exe
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\bin\Debug\net8.0\Projeto perguntas no C#.deps.json
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\bin\Debug\net8.0\Projeto perguntas no C#.runtimeconfig.json
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\bin\Debug\net8.0\Projeto perguntas no C#.dll
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\bin\Debug\net8.0\Projeto perguntas no C#.pdb
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\obj\Debug\net8.0\Projeto perguntas no C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\obj\Debug\net8.0\Projeto perguntas no C#.AssemblyInfoInputs.cache
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\obj\Debug\net8.0\Projeto perguntas no C#.AssemblyInfo.cs
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\obj\Debug\net8.0\Projeto perguntas no C#.csproj.CoreCompileInputs.cache
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\obj\Debug\net8.0\Projeto perguntas no C#.dll
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\obj\Debug\net8.0\refint\Projeto perguntas no C#.dll
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\obj\Debug\net8.0\Projeto perguntas no C#.pdb
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\obj\Debug\net8.0\Projeto perguntas no C#.genruntimeconfig.cache
+C:\Users\432291624\Documents\Projetos\Projeto perguntas no C#\obj\Debug\net8.0\ref\Projeto perguntas no C#.dll
